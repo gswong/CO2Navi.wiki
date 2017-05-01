@@ -1,7 +1,7 @@
 # Seattle Environmental Justice Hackathon
 This project was an entry in the [hackathon event](https://www.meetup.com/openseattle/events/239457240/) sponsored by [Open Seattle](http://openseattle.org). We thank Facebook Seattle for hosting us at their offices and the organizers for putting together an amazing event.
 ## CO2Navi Design Specs
-
+### CO2 savings calculator integrated with Google Maps directions 
 Tackling the CO2 problem
 * Large scale problem
 * Harms communities with fragile infrastructure
