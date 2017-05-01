@@ -1,4 +1,5 @@
 # Seattle Environmental Justice Hackathon
+This project was an entry in the [hackathon event](https://www.meetup.com/openseattle/events/239457240/) sponsored by Open Seattle.
 ## CO2Navi Design Specs
 
 Tackling the CO2 problem
