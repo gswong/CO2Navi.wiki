@@ -10,8 +10,8 @@ Tackling the CO2 problem
 Our approach - Encourage change in behaviors on a small scale
 * Directions in Google Maps give transportation options
 * Calculate CO2 footprint using averages per transportation option
-* Display CO2 savings instead of CO2 usage for positive reinforcement
 * [Transportation CO2 data from Sightline Institute](http://www.sightline.org/maps-and-graphics/climate-co2bymode/)
+* Display CO2 savings instead of CO2 usage for positive reinforcement
 * Display CO2 savings per transportation option to allow user to make a more informed decision
 
 Build momentum - Histogram of savings
