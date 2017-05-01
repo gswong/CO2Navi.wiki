@@ -3,7 +3,7 @@ This project was an entry in the [hackathon event](https://www.meetup.com/opense
 ## CO2Navi Design Specs
 ### CO2 savings calculator integrated with Google Maps directions 
 Tackling the CO2 problem
-* Large scale problem
+* Large scale problem with global effects
 * Harms communities with fragile infrastructure
 * Transportation contributes a large portion
 
