@@ -4,7 +4,7 @@
 Tackling the CO2 problem
 * Large scale problem
 * Harms communities with fragile infrastructure
-* Transportation accounts for a large portion
+* Transportation contributes a large portion
 
 Our approach - Encourage change in behaviors on a small scale
 * Google Map directions give transportation options
