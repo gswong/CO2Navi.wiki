@@ -14,8 +14,8 @@ Our approach - Encourage change in behaviors on a small scale
 * Display CO2 savings instead of CO2 usage for positive reinforcement
 * Display CO2 savings per transportation option to allow user to make a more informed decision
 
-Build momentum - Histogram of savings
-* Track history of choices and keep tally of CO2 savings
+Build momentum - Track history of savings
+* Record past choices and keep tally of CO2 savings
 * Aggregate effects of user choices to show small changes in behavior add up over time
 
 Scale out - Friend activity feed
