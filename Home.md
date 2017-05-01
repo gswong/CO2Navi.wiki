@@ -1,4 +1,5 @@
-# CO2Navi Design Doc
+# Seattle Environmental Justice Hackathon
+## CO2Navi Design Doc
 
 Tackling the CO2 problem
 * Large scale problem
