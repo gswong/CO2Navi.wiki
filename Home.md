@@ -19,3 +19,4 @@ Build momentum - Histogram of savings
 Scale out - Friend activity feed
 * Share CO2 savings with friends
 * Encourage others to use the app and change their travel behavior
+![](https://raw.githubusercontent.com/gswong/CO2Navi/master/co2navi.jpg)
