@@ -11,10 +11,10 @@ Our approach - Encourage change in behaviors on a small scale
 * Use savings as a metric to encourage positive reinforcement
 * Display CO2 savings per transportation option to allow user to make a more informed decision
 
-Build momentum
+Build momentum - Histogram of savings
 * Track history of choices and keep tally of CO2 savings
 * Aggregate effects of user choices to show small changes in behavior add up over time
 
-Scale out
+Scale out - Friend activity feed
 * Share CO2 savings with friends
 * Encourage others to use the app and change their travel behavior
