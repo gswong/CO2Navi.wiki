@@ -4,7 +4,7 @@ Tackling the CO2 problem
 * Transportation accounts for a large portion
 
 Our approach - Encourage change in behaviors on a small scale
-* Map directions that give transportation options
+* Map direction give transportation options
 * Calculate CO2 footprint using averages per transportation option
 * Use savings as a metric to encourage positive reinforcement
 
